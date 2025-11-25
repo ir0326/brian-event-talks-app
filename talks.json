@@ -1,0 +1,38 @@
+[
+  {
+    "title": "The Future of Artificial Intelligence",
+    "speakers": ["Jane Doe"],
+    "category": ["AI", "Machine Learning"],
+    "description": "A deep dive into the latest advancements in AI and what to expect in the coming years."
+  },
+  {
+    "title": "Building Scalable Web Applications",
+    "speakers": ["John Smith"],
+    "category": ["Web Development", "Scalability"],
+    "description": "Learn how to design and build web applications that can handle millions of users."
+  },
+  {
+    "title": "Cybersecurity in the Modern Age",
+    "speakers": ["Emily Jones", "Michael Brown"],
+    "category": ["Cybersecurity", "Privacy"],
+    "description": "An overview of the current cybersecurity landscape and how to protect your data."
+  },
+  {
+    "title": "The Power of Quantum Computing",
+    "speakers": ["David Wilson"],
+    "category": ["Quantum Computing", "Physics"],
+    "description": "Explore the mind-bending world of quantum computing and its potential to change the world."
+  },
+  {
+    "title": "Introduction to Blockchain Technology",
+    "speakers": ["Sarah Miller"],
+    "category": ["Blockchain", "Cryptocurrency"],
+    "description": "A beginner-friendly introduction to the technology behind Bitcoin and other cryptocurrencies."
+  },
+  {
+    "title": "The Art of User Experience Design",
+    "speakers": ["Chris Green"],
+    "category": ["UX Design", "UI Design"],
+    "description": "Learn how to create intuitive and user-friendly interfaces that delight your users."
+  }
+]

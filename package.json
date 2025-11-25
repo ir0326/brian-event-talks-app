@@ -1,0 +1,12 @@
+{
+  "name": "tech-talk-event",
+  "version": "1.0.0",
+  "description": "A website for a 1-day tech talk event.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
